@@ -158,9 +158,9 @@ How it works:
 
 How it works:
 
-* > Ensures that if you denoise an image and then “re-noise” it, you should get the original LDCT back.
+> * Ensures that if you denoise an image and then “re-noise” it, you should get the original LDCT back.
 
-* > Reduces hallucinations (false structures) and preserves anatomy.
+> * Reduces hallucinations (false structures) and preserves anatomy.
 
 
 ***
