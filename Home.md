@@ -34,7 +34,7 @@ III. Drawbacks of Traditional Methods
 
 > * No noise suppression built-in, so diagnostic structures may be hidden.
 
-2.IR Iterative Reconstruction
+2. IR Iterative Reconstruction
 
 > * Requires long reconstruction times.
 
