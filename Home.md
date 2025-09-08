@@ -169,39 +169,39 @@ VII. Challenges
 
 1. Data Availability and Diversity
 
-* High-quality Normal-Dose CT (NDCT) datasets are limited due to privacy and radiation concerns.
+> * High-quality Normal-Dose CT (NDCT) datasets are limited due to privacy and radiation concerns.
 
-* GANs require large, diverse datasets to generalize.
+> * GANs require large, diverse datasets to generalize.
 
-* Small datasets leads to risk of overfitting.
+> * Small datasets leads to risk of overfitting.
 
 
 2. Hallucinations / Anatomical Fidelity
 
-* GANs may generate false structures (hallucinations).
+> * GANs may generate false structures (hallucinations).
 
-* Even perceptually realistic images may misrepresent small lesions or vessels, potentially misleading clinicians.
+> * Even perceptually realistic images may misrepresent small lesions or vessels, potentially misleading clinicians.
 
 
 3. Stability and Training Complexity
 
-* GAN training is inherently unstable, especially with dual-domain discriminators (Paper 2).
+> * GAN training is inherently unstable, especially with dual-domain discriminators (Paper 2).
 
-* Balancing multiple losses (adversarial + perceptual + reconstruction + frequency) is challenging.
+> * Balancing multiple losses (adversarial + perceptual + reconstruction + frequency) is challenging.
 
 
 4. Generalization Across Scanners or Protocols
 
-* LDCT noise patterns vary with scanner type, imaging protocol, body part, patient size.
+> * LDCT noise patterns vary with scanner type, imaging protocol, body part, patient size.
 
-* Models trained on one dataset may fail on another without retraining or fine-tuning.
+> * Models trained on one dataset may fail on another without retraining or fine-tuning.
 
 
 5. Clinical Integration
 
-* Hospitals require fast, reliable, and interpretable models.
+> * Hospitals require fast, reliable, and interpretable models.
 
-* GAN outputs must be validated thoroughly to be trustworthy for diagnosis.
+> * GAN outputs must be validated thoroughly to be trustworthy for diagnosis.
 
 
 ***
