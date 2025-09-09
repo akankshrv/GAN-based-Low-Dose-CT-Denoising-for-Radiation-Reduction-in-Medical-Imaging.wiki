@@ -89,7 +89,7 @@ V. Why GAN ?
 
 * Generative Adversarial Networks (GANs) offer a promising solution by learning a mapping between noisy LDCT images and their high-quality Normal-Dose CT (NDCT) counterparts.
 
-* Learns a direct LDCT → NDCT mapping, suppressing noise while preserving sharp details.
+* Learns a direct LDCT to NDCT mapping, suppressing noise while preserving sharp details.
 
 * Once trained, GANs are fast at inference (real-time denoising possible).
 
@@ -122,7 +122,7 @@ How it works:
 
 * GAN with two discriminators (dual-domain):
 
-> * Image domain discriminator → checks realism of denoised CT image.
+> * Image domain discriminator , checks realism of denoised CT image.
 
 > * Frequency domain discriminator (Fourier domain basically waves or patterns) ensures noise suppression in frequency spectrum.
 
