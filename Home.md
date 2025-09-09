@@ -185,7 +185,7 @@ VII. Challenges
 
 3. Stability and Training Complexity
 
-> * GAN training is inherently unstable, especially with dual-domain discriminators (Paper 2).
+> * GAN training is inherently unstable, especially with dual-domain discriminators.
 
 > * Balancing multiple losses (adversarial + perceptual + reconstruction + frequency) is challenging.
 
