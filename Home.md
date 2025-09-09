@@ -208,15 +208,21 @@ VII. Challenges
 
 VIII. Future Scope
 
-1. Automated Radiology Report Generation
+1. Multi-Domain and Hybrid GANs
+
+> * Combining image domain + frequency domain + physics constraints (like DU-GAN + Optimization-inspired GAN) can improve fidelity.
+
+> * Could extend to 3D volumetric CT denoising instead of slice-wise 2D.
+
+2. Automated Radiology Report Generation
 
 > Working: GANs first denoise LDCT scans , LLM agents analyze the enhanced images , generate draft radiology reports in structured format (findings, impression, confidence levels).
 
-2. Interactive Clinical Assistant for Low-Dose Imaging
+3. Interactive Clinical Assistant for Low-Dose Imaging
 
 > Working: A radiologist uploads a denoised CT scan , LLM agent explains what artifacts were reduced, what anatomical regions look improved, and possible uncertainties.
 
-3. Multi-Modal Integration (CT + EHR + Labs)
+4. Multi-Modal Integration (CT + EHR + Labs)
 
 > Working: GAN denoises CT , LLM agent cross-references EHR data, lab values, and prior scans , generates a comprehensive diagnostic suggestion.
 
