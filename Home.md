@@ -6,7 +6,7 @@ Author: Akanksh Ramanagara Vijaykumar
 
 ***
 
-I. Introduction
+I. ## Introduction
 
 * The increasing use of computed tomography (CT) in medical imaging has raised concerns about patient exposure to ionizing radiation.
 * A promising approach to address this challenge is to reduce the radiation dose during acquisition, but this often results in low-dose CT (LDCT) scans that are noisy and of poor diagnostic quality.
